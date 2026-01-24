@@ -10,17 +10,19 @@
 
     {{ $items := sort .Site.Data.videos.items "year" "desc" }}
     {{ if $items }}
-      <div class="gallery-grid">
+      <div class="gallery-grid" style="gap: 2rem;">
         {{ range $items }}
           {{ $thumb := printf "https://media.rustyploughfc.com/%s" .thumbnail }}
           <div>
             <a href="{{ .url }}" target="_blank" rel="noopener noreferrer" class="gallery-item" aria-label="Watch {{ .title }} ({{ .year }})">
-              <img src="{{ $thumb }}" alt="{{ .title }} ({{ .year }})">
-              <div class="play-icon">▶</div>
+              <img src="{{ $thumb }}" alt="{{ .title }} ({{ .year }})" loading="lazy">
+              <svg viewBox="0 0 100 100" width="96" height="96" style="position:absolute; top:50%; left:50%; transform:translate(-50%, -50%); z-index:2; pointer-events:none; opacity:0.9;">
+                <circle cx="50" cy="50" r="48" fill="rgba(0,0,0,0.55)" />
+                <polygon points="42,32 42,68 70,50" fill="#ffffff" />
+              </svg>
             </a>
             <div style="margin-top:0.5rem; text-align:center;">
-              <strong style="color: var(--secondary-color);">{{ .title }}</strong>
-              <span style="color:#999;"> • {{ .year }}</span>
+              <strong style="color: var(--secondary-color);">{{ .year }} - {{ .title }}</strong>
             </div>
           </div>
         {{ end }}

@@ -21,6 +21,10 @@ buildFuture = true
     name = "Blog"
     url = "/blog/"
     weight = 3
+  [[menu.main]]
+    name = "Videos"
+    url = "/videos/"
+    weight = 4
 
 [markup]
   [markup.goldmark]

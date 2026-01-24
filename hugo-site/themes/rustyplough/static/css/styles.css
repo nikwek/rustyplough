@@ -611,6 +611,7 @@ a:hover {
 }
 
 .gallery-item {
+    display: block;
     position: relative;
     overflow: hidden;
     border-radius: 10px;
