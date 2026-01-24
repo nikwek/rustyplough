@@ -14,10 +14,10 @@ match_id: "ireland-2017"
 It started as an innocent discussion in a pub. Furlong told us about renewing his vows with Mira in Ireland. We jokingly asked if we could join... the seed was planted... beers were consumed... ideas about playing a game in Ireland started floating around... more beers were consumed... plans were made... and so, the The Greatest International Friendly Ever (GIFE) was born. In hindsight, we probably should have told Mira. This is the first GIFE, so it received A LOT of media coverage. Michael Furlong's magnum opus is [this video](https://vimeo.com/307345625) which, we are sure, will eventually turn into the greatest documentary ever about old men playing football.
 
 <figure style="text-align: center; margin: 2rem 0;">
-  <div style="max-width: 800px; margin: 0 auto;">
-    {{< vimeo 307345625 >}} 
-  </div>
-  <figcaption style="margin-top: 0.5rem; font-style: italic; color: #999;">©️ Slap Agency</figcaption>
+  <a href="https://vimeo.com/307345625" target="_blank" rel="noopener noreferrer" style="display:inline-block; max-width: 800px; margin: 0 auto;">
+    <img src="https://media.rustyploughfc.com/GIFE-I-the-mad-14.png" alt="Watch the Ireland 2017 GIFE video on Vimeo" style="width:100%; height:auto; border-radius: 10px;">
+  </a>
+  <figcaption style="margin-top: 0.5rem; font-style: italic; color: #999;">©️ Slap Agency — Click image to watch on Vimeo</figcaption>
 </figure>
 
 
