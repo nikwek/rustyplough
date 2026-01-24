@@ -14,10 +14,15 @@ match_id: "ireland-2017"
 It started as an innocent discussion in a pub. Furlong told us about renewing his vows with Mira in Ireland. We jokingly asked if we could join... the seed was planted... beers were consumed... ideas about playing a game in Ireland started floating around... more beers were consumed... plans were made... and so, the The Greatest International Friendly Ever (GIFE) was born. In hindsight, we probably should have told Mira. This is the first GIFE, so it received A LOT of media coverage. Michael Furlong's magnum opus is [this video](https://vimeo.com/307345625) which, we are sure, will eventually turn into the greatest documentary ever about old men playing football.
 
 <figure style="text-align: center; margin: 2rem 0;">
-  <a href="https://vimeo.com/307345625" target="_blank" rel="noopener noreferrer" style="display:inline-block; max-width: 800px; margin: 0 auto;">
-    <img src="https://media.rustyploughfc.com/GIFE-I-the-mad-14.png" alt="Watch the Ireland 2017 GIFE video on Vimeo" style="width:100%; height:auto; border-radius: 10px;">
+  <a href="https://vimeo.com/307345625" target="_blank" rel="noopener noreferrer" aria-label="Watch the Ireland 2017 GIFE video on Vimeo"
+     style="display:inline-block; position: relative; max-width: 800px; margin: 0 auto; overflow: hidden; border-radius: 10px;">
+    <img src="https://media.rustyploughfc.com/GIFE-I-the-mad-14.png" alt="Watch the Ireland 2017 GIFE video on Vimeo" style="width:100%; height:auto; display:block;">
+    <svg viewBox="0 0 100 100" width="96" height="96" style="position:absolute; top:50%; left:50%; transform:translate(-50%, -50%); z-index:2; pointer-events:none; opacity:0.9;">
+      <circle cx="50" cy="50" r="48" fill="rgba(0,0,0,0.55)" />
+      <polygon points="42,32 42,68 70,50" fill="#ffffff" />
+    </svg>
   </a>
-  <figcaption style="margin-top: 0.5rem; font-style: italic; color: #999;">©️ Slap Agency — Click image to watch on Vimeo</figcaption>
+  <figcaption style="margin-top: 0.5rem; font-style: italic; color: #999;">©️ Slap Agency aka Michael Furlong aka "The Canary"</figcaption>
 </figure>
 
 
