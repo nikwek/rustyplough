@@ -1,0 +1,33 @@
+{{ define "main" }}
+<section class="section">
+  <div class="container">
+    <h1>{{ .Title }}</h1>
+    {{ with .Content }}
+      <div class="content-card" style="margin-top:1rem;">
+        {{ . }}
+      </div>
+    {{ end }}
+
+    {{ $items := sort .Site.Data.videos.items "year" "desc" }}
+    {{ if $items }}
+      <div class="gallery-grid">
+        {{ range $items }}
+          {{ $thumb := printf "https://media.rustyploughfc.com/%s" .thumbnail }}
+          <div>
+            <a href="{{ .url }}" target="_blank" rel="noopener noreferrer" class="gallery-item" aria-label="Watch {{ .title }} ({{ .year }})">
+              <img src="{{ $thumb }}" alt="{{ .title }} ({{ .year }})">
+              <div class="play-icon">▶</div>
+            </a>
+            <div style="margin-top:0.5rem; text-align:center;">
+              <strong style="color: var(--secondary-color);">{{ .title }}</strong>
+              <span style="color:#999;"> • {{ .year }}</span>
+            </div>
+          </div>
+        {{ end }}
+      </div>
+    {{ else }}
+      <p>No videos found.</p>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
