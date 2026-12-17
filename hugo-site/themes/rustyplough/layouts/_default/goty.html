@@ -1,0 +1,60 @@
+{{ define "main" }}
+{{ $goty := .Site.Data.goty2026 }}
+<style>
+  .goty { max-width: 900px; scroll-margin-top: 8rem; }
+  .goty [hidden] { display: none !important; }
+  .goty-intro { text-align: center; margin-bottom: 1.5rem; }
+  .goty-card { background: var(--bg-card); border: 2px solid transparent; border-radius: 10px; padding: 1rem; }
+  .goty-card h2 { color: var(--secondary-color); font-size: 1.3rem; margin: 0 0 0.75rem; }
+  .goty-card video { display: block; width: 100%; max-height: 70vh; background: #000; border-radius: 6px; }
+  .goty-pick { display: flex; align-items: center; gap: 0.6rem; margin-top: 0.75rem; padding: 0.6rem; cursor: pointer; font-weight: 600; }
+  .goty-pick input { width: 1.3rem; height: 1.3rem; accent-color: var(--secondary-color); }
+  .goty-ballot .goty-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 1.25rem; }
+  .goty-ballot .goty-card:has(input:checked) { border-color: var(--secondary-color); }
+  .goty-actions { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-top: 1.25rem; }
+  .goty-ballot .goty-actions { justify-content: center; }
+  .goty-btn { font: inherit; font-weight: 700; padding: 0.75rem 1.5rem; border: 2px solid var(--secondary-color); border-radius: 6px; background: var(--secondary-color); color: #000; cursor: pointer; }
+  .goty-btn.secondary { background: transparent; color: var(--secondary-color); }
+  .goty-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+  .goty-thanks { text-align: center; padding: 2rem 1rem; }
+  .goty-message { text-align: center; margin-top: 1rem; }
+</style>
+
+<section class="section">
+  <div class="container goty" id="goty">
+    <div class="goty-intro">
+      <h1>{{ .Title }}</h1>
+      <p id="goty-intro-text">Loading…</p>
+    </div>
+
+    <form id="goty-form" hidden>
+      <div class="goty-cards">
+        {{ range $goty.goals }}
+        <div class="goty-card" data-goal="{{ .id }}" data-title="{{ .title }}" hidden>
+          <h2>{{ .title }}</h2>
+          <video controls playsinline preload="none" poster="{{ $goty.media_base }}goty2026-{{ .id }}.jpg" src="{{ $goty.media_base }}goty2026-{{ .id }}.mp4"></video>
+          <label class="goty-pick" hidden><input type="radio" name="goal" value="{{ .id }}"> Pick this goal</label>
+        </div>
+        {{ end }}
+      </div>
+      <div class="goty-actions">
+        <button type="button" class="goty-btn secondary" id="goty-back">Back</button>
+        <button type="button" class="goty-btn" id="goty-next">Next goal</button>
+        <button type="submit" class="goty-btn" id="goty-submit" disabled hidden>Cast my vote</button>
+      </div>
+    </form>
+
+    <div id="goty-thanks" class="goty-card goty-thanks" hidden>
+      <h2>Thank you for voting!</h2>
+      <p>You voted for <strong id="goty-mine"></strong>.</p>
+      <p>The winner will be announced at the party tonight.</p>
+    </div>
+    <p id="goty-message" class="goty-message" role="status"></p>
+    <noscript><p class="goty-message">Please turn on JavaScript to watch and vote.</p></noscript>
+  </div>
+</section>
+{{ end }}
+
+{{ define "scripts" }}
+<script src="{{ "js/goty.js" | relURL }}"></script>
+{{ end }}

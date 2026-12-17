@@ -1,0 +1,11 @@
+{
+  "closes_at": "2026-12-18T00:00:00-08:00",
+  "media_base": "https://media.rustyploughfc.com/",
+  "goals": [
+    { "id": "andy-bohemians", "title": "Andy v Bohemians" },
+    { "id": "jeremy-oakland-og", "title": "Jeremy v Oakland OG" },
+    { "id": "michael-juventus", "title": "Michael v Juventus" },
+    { "id": "peter-arsenal", "title": "Peter v Arsenal" },
+    { "id": "tyler-raiders", "title": "Tyler v Raiders" }
+  ]
+}
